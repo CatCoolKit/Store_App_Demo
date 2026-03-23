@@ -61,6 +61,13 @@ Output:
 
 On app start, the app shows **Onboarding** first, then navigates to **Login** via the button.
 
+## Demo Login Account
+
+Use the following credentials to log in:
+
+- Phone: `0900000000`
+- Password: `123456`
+
 ## Cursor files
 
 The repository ignores Cursor workspace files under `.cursor/` via `.gitignore` to avoid committing them.
